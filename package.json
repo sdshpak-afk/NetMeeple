@@ -1,14 +1,13 @@
 {
-  "name": "NetMeeple",
+  "name": "neteeple",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "a virtual tabletop (VTT) for playing tabletop role-playing games (TTRPGs) online",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "sdshpak-afk",
+  "license": "MIT",
+  "private": true,
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
