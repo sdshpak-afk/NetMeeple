@@ -1,9 +1,8 @@
 {
-  "name": "neteeple",
+  "name": "netmeeple",
   "version": "1.0.0",
   "description": "a virtual tabletop (VTT) for playing tabletop role-playing games (TTRPGs) online",
-  "scripts": {
-  },
+  "scripts": {},
   "keywords": [],
   "author": "sdshpak-afk",
   "license": "MIT",
@@ -16,5 +15,8 @@
     }
   },
   "packageManager": "pnpm@12.28.0",
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "typescript": "~6.0.3"
+  }
 }
