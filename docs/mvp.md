@@ -73,21 +73,21 @@ accounts.
 
 1. **Characters** — the GM creates a character together with a player, and the player edits its name, avatar, and
    background.
-   *Why:* character sheets need form validation and file uploads; planned for stage 2.
+   - _Why:_ character sheets need form validation and file uploads; planned for stage 2.
 2. **Maps** — the GM chooses a map image, and all players in the session see it. Later, the map becomes a 3D voxel
    map where the GM can add blocks and apply textures.
-   *Why:* a real-time map is a separate large feature; planned for stage 3 (2D) and stage 5 (3D).
+   - _Why:_ a real-time map is a separate large feature; planned for stage 3 (2D) and stage 5 (3D).
 3. **Video chat** — video for up to 6 participants, showing character names.
-   *Why:* players use Discord for now; planned for stage 4.
+   - _Why:_ players use Discord for now; planned for stage 4.
 4. **AI-generated scenarios** — the AI receives a short description of the setting and the players, and plays as
    the GM.
-   *Why:* depends on characters and maps; planned for stages 3.5 and 7.
+   - _Why:_ depends on characters and maps; planned for stages 3.5 and 7.
 5. **Demo mode** — a guest joins a demo session without signing up.
-   *Why:* it is useful only when there is a public deployment to show.
+   - _Why:_ it is useful only when there is a public deployment to show.
 6. **Hidden GM rolls** — rolls that only the GM can see.
-   *Why:* all rolls are public in the MVP to keep the roll logic simple.
+   - _Why:_ all rolls are public in the MVP to keep the roll logic simple.
 7. **Notifications** — for example, telling players that a session was deleted.
-   *Why:* needs a separate notification system that the MVP doesn't need.
+   - _Why:_ needs a separate notification system that the MVP doesn't need.
 8. **Official Cyberpunk RED content** — rulebook texts, art, and lore.
-   *Why:* they are copyrighted by R. Talsorian Games. The project implements game mechanics only; the GM enters
-   their own content.
+   - _Why:_ they are copyrighted by R. Talsorian Games. The project implements game mechanics only; the GM enters
+     their own content.
