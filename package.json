@@ -2,7 +2,14 @@
   "name": "netmeeple",
   "version": "1.0.0",
   "description": "a virtual tabletop (VTT) for playing tabletop role-playing games (TTRPGs) online",
-  "scripts": {},
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev",
+    "typecheck": "pnpm -r typecheck"
+  },
   "keywords": [],
   "author": "sdshpak-afk",
   "license": "MIT",
