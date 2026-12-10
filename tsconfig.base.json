@@ -7,8 +7,6 @@
     "resolveJsonModule": true,
     "noUncheckedIndexedAccess": true,
     "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
     "noImplicitOverride": true,
     "noFallthroughCasesInSwitch": true,
   },
