@@ -1,6 +1,7 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
+import { APP_NAME } from "@netmeeple/shared";
 
 describe('AppController', () => {
   let appController: AppController;
@@ -15,8 +16,8 @@ describe('AppController', () => {
   });
 
   describe('root', () => {
-    it('should return "Hello World!"', () => {
-      expect(appController.getHello()).toBe('Hello World!');
+    it(`should return "Hello World, ${APP_NAME}"`, () => {
+      expect(appController.getHello()).toBe(`Hello World, ${APP_NAME}`);
     });
   });
 });
