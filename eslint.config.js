@@ -1,24 +1,17 @@
-import js from '@eslint/js'
-import globals from 'globals'
-import reactHooks from 'eslint-plugin-react-hooks'
-import reactRefresh from 'eslint-plugin-react-refresh'
-import tseslint from 'typescript-eslint'
-import eslintConfigPrettier from 'eslint-config-prettier/flat'
-import { defineConfig, globalIgnores } from 'eslint/config'
+import js from '@eslint/js';
+import globals from 'globals';
+import reactHooks from 'eslint-plugin-react-hooks';
+import reactRefresh from 'eslint-plugin-react-refresh';
+import tseslint from 'typescript-eslint';
+import eslintConfigPrettier from 'eslint-config-prettier/flat';
+import { defineConfig, globalIgnores } from 'eslint/config';
 
 export default defineConfig([
-  globalIgnores([
-    '**/dist/**',
-    '**/node_modules/**',
-    '**/coverage/**',
-  ]),
-    // Global for TS
+  globalIgnores(['**/dist/**', '**/node_modules/**', '**/coverage/**']),
+  // Global for TS
   {
     files: ['**/*.{ts,tsx}'],
-    extends: [
-      js.configs.recommended,
-      tseslint.configs.recommendedTypeChecked,
-    ],
+    extends: [js.configs.recommended, tseslint.configs.recommendedTypeChecked],
     rules: {
       '@typescript-eslint/no-unused-vars': [
         'error',
@@ -37,13 +30,10 @@ export default defineConfig([
     },
   },
 
-    // Special for 'apps/web'
+  // Special for 'apps/web'
   {
     files: ['apps/web/**/*.{ts,tsx}'],
-    extends: [
-      reactHooks.configs.flat.recommended,
-      reactRefresh.configs.vite,
-    ],
+    extends: [reactHooks.configs.flat.recommended, reactRefresh.configs.vite],
     languageOptions: {
       globals: globals.browser,
     },
@@ -55,5 +45,5 @@ export default defineConfig([
       globals: globals.node,
     },
   },
-  eslintConfigPrettier
-])
+  eslintConfigPrettier,
+]);

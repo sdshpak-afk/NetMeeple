@@ -1,5 +1,5 @@
 import { Injectable } from '@nestjs/common';
-import { APP_NAME } from "@netmeeple/shared";
+import { APP_NAME } from '@netmeeple/shared';
 
 @Injectable()
 export class AppService {

@@ -13,7 +13,7 @@
     "noEmit": true,
 
     /* Linting */
-    "erasableSyntaxOnly": true,
+    "erasableSyntaxOnly": true
   },
   "include": ["vite.config.ts"]
 }

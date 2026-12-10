@@ -8,6 +8,6 @@
     "noUncheckedIndexedAccess": true,
     "strict": true,
     "noImplicitOverride": true,
-    "noFallthroughCasesInSwitch": true,
-  },
+    "noFallthroughCasesInSwitch": true
+  }
 }

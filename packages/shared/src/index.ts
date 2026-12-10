@@ -1,1 +1,1 @@
-export const APP_NAME = "NetMeeple";
+export const APP_NAME = 'NetMeeple';

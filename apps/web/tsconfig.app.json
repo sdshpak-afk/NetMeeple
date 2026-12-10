@@ -17,7 +17,7 @@
     "customConditions": ["@netmeeple/source"],
 
     /* Linting */
-    "erasableSyntaxOnly": true,
+    "erasableSyntaxOnly": true
   },
   "include": ["src"]
 }
