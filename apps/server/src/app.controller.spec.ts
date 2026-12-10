@@ -1,7 +1,7 @@
 import { Test, TestingModule } from '@nestjs/testing';
 import { AppController } from './app.controller.js';
 import { AppService } from './app.service.js';
-import { APP_NAME } from "@netmeeple/shared";
+import { APP_NAME } from '@netmeeple/shared';
 
 describe('AppController', () => {
   let appController: AppController;
