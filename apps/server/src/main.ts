@@ -1,4 +1,4 @@
-import { env } from './load-env.js';
+import { env } from './env.js';
 import { NestFactory } from '@nestjs/core';
 import { AppModule } from './app.module.js';
 
