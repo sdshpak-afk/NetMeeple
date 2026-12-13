@@ -12,6 +12,8 @@
     "outDir": "./dist",
     "rootDir": ".",
     "incremental": true,
-    "types": ["vitest/globals", "node"]
+    "types": ["vitest/globals", "node"],
+    // add custom condition because lint is failed before build
+    "customConditions": ["@netmeeple/source"]
   }
 }
