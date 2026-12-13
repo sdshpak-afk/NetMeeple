@@ -13,7 +13,8 @@
     "rootDir": ".",
     "incremental": true,
     "types": ["vitest/globals", "node"],
-    // add custom condition because lint is failed before build
+    // Resolve @netmeeple/shared from its TS source, so typecheck, ESLint and
+    // the IDE work without a built dist/. Reset in tsconfig.build.json.
     "customConditions": ["@netmeeple/source"]
   }
 }

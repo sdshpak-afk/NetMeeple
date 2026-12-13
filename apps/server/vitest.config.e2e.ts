@@ -14,8 +14,6 @@ export default defineConfig({
     globals: true,
     root: './',
     include: ['**/*.e2e-spec.ts'],
-    // env.ts validates DATABASE_URL on import. Tests mock PrismaService,
-    // so any valid URL works and no real database is used.
     env: {
       DATABASE_URL: 'postgresql://localhost:5432/test',
     },
