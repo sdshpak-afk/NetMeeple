@@ -12,6 +12,9 @@
     "outDir": "./dist",
     "rootDir": ".",
     "incremental": true,
-    "types": ["vitest/globals", "node"]
+    "types": ["vitest/globals", "node"],
+    // Resolve @netmeeple/shared from its TS source, so typecheck, ESLint and
+    // the IDE work without a built dist/. Reset in tsconfig.build.json.
+    "customConditions": ["@netmeeple/source"]
   }
 }

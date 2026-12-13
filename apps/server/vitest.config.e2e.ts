@@ -14,5 +14,8 @@ export default defineConfig({
     globals: true,
     root: './',
     include: ['**/*.e2e-spec.ts'],
+    env: {
+      DATABASE_URL: 'postgresql://localhost:5432/test',
+    },
   },
 });
