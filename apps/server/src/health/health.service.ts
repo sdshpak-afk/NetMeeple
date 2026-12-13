@@ -4,13 +4,14 @@ import {
   Logger,
 } from '@nestjs/common';
 import { PrismaService } from '../prisma/prisma.service.js';
+import type { HealthResponse } from '@netmeeple/shared';
 
 @Injectable()
 export class HealthService {
-  constructor(private readonly prisma: PrismaService) {}
   private readonly logger = new Logger(HealthService.name);
+  constructor(private readonly prisma: PrismaService) {}
 
-  async check() {
+  async check(): Promise<HealthResponse> {
     let timer: NodeJS.Timeout | undefined;
 
     try {
@@ -30,7 +31,7 @@ export class HealthService {
       throw new ServiceUnavailableException({
         status: 'error',
         database: 'down',
-      });
+      } satisfies HealthResponse);
     } finally {
       clearTimeout(timer);
     }
