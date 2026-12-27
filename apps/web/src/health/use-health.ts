@@ -2,7 +2,7 @@ import type { HealthResponse } from '@netmeeple/shared';
 import { useEffect, useState } from 'react';
 import { fetchHealth } from './fetch-health.ts';
 
-type HealthState =
+export type HealthState =
   | { status: 'loading' }
   | { status: 'unreachable' }
   | { status: 'ready'; health: HealthResponse };
