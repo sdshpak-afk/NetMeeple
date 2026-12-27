@@ -11,8 +11,8 @@ function healthMessage(state: HealthState): string {
       } else {
         return 'Server is running, but the database is down';
       }
-    case 'unreachable':
-      return 'Server is unreachable';
+    // case 'unreachable':
+    //   return 'Server is unreachable';
   }
 }
 export function HealthStatus() {
