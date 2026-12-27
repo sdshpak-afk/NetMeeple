@@ -5,5 +5,8 @@ dist
 .env*
 !.env.example
 *.tsbuildinfo
+.DS_Store
+*.log
+
 
 apps/server/src/generated
